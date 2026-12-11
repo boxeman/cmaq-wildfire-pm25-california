@@ -1,12 +1,11 @@
 cff-version: 1.2.0
 message: "If you use this reproducibility package, please cite the archived Zenodo release."
 title: "Reproducibility package for evaluating CMAQ representation of wildfire PM2.5 in California 2008–2018"
-version: 1.0.0
-date-released: 2026-09-09
+version: 1.1.0
+date-released: 2026-12-11
 type: software
-doi: 10.5281/zenodo.22677978
 repository-code: "https://github.com/boxeman/cmaq-wildfire-pm25-california"
-abstract: "Frozen data, code, fold assignments, metrics, figures, and recalculated tables supporting a California fire-season evaluation of CMAQ PM2.5 and a leakage-resistant Random Forest diagnostic."
+abstract: "Reproducibility package for the revised California CMAQ wildfire PM2.5 evaluation. Includes original v1.0.0 analysis files plus lag analyses, physical site-day and fire-radius sensitivities, a physical AQS site-year Random Forest rerun, and EPA AQS, Dryad and supplied CMAQ archive audits."
 authors:
   - given-names: Eimy X.
     family-names: Bonilla

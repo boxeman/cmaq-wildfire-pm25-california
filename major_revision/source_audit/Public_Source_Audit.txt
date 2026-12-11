@@ -1,0 +1,26 @@
+Public source check for the frozen CMAQ–AQS study data
+4 December 2026
+
+Dryad fire-only CMAQ comparison
+
+All 11 annual GeoTIFFs matched the SHA-256 digests published in Dryad version 3 (https://doi.org/10.5061/dryad.sxksn03b3). The archive README identifies a change from the 12US1 grid to 12US2 in 2013, consistent with the raster dimensions. The TIFFs contain 365 or 366 bands and do not carry explicit per-band dates. The comparison used band 1 as January 1 and one band per calendar day, including leap days. Monitor coordinates were transformed from geographic longitude and latitude into the TIFF's declared Lambert conformal conic CRS. The containing pixel was sampled, with no spatial interpolation. Previous- and following-day samples served as date-alignment checks.
+
+All 187,069 eligible frozen instrument-days could be sampled. Pearson r was 0.957 for the same date, 0.303 for the previous day, and 0.268 for the following day. Same-day correlation was highest in every year. The median absolute difference was 0.021 µg/m³, MAE was 0.391 µg/m³, and RMSE was 7.64 µg/m³. 73.39% agreed within 0.1 µg/m³, and 94.73% agreed within 1 µg/m³. The strong same-day agreement supports a closely related model lineage. It does not reproduce the original extraction.
+
+For the 18 flagged instrument-days (frozen CMAQ total >557 µg/m³), all sampled Dryad fire-only values exceeded 131 µg/m³ and 14 exceeded 557 µg/m³. Dryad fire-only values ranged from 131.02 to 5,819.54 µg/m³. The mean absolute difference against the frozen fire-only field was 574.81 µg/m³. This corroborates the presence of exceptional modeled fire concentrations at many flagged times and locations. The archive provides the fire-only difference field. Exact verification of the frozen all-source totals, the no-fire output, and the original cell and daily aggregation choices still requires the original records and fields.
+
+EPA AQS observation comparison
+
+EPA daily AirData summaries for parameters 88101 and 88502 were downloaded for 2008–2018. The join matched California state, county, site number, POC (instrument identifier), and Date Local. Concentrations are µg/m³ at local conditions. The eligible candidates included event-included and no-event summaries, and excluded event-excluded summaries. Where the public file contained multiple daily summaries for the same instrument and date, the comparison recorded the closest individual arithmetic mean. This checks whether a corresponding public value exists. It does not establish which reporting standard or duration the original AMET processing chose.
+
+The public archive had at least one candidate for each of the 187,069 frozen instrument-days. 186,855 (99.89%) agreed within 0.05 µg/m³, including all 18 observations paired with flagged modeled totals. 144,691 (77.35%) agreed within 0.0001 µg/m³. Both EPA parameter codes were needed. 214 rows differed by more than 0.05 µg/m³ from the closest eligible public mean. Of those, 145 differed by more than 1 µg/m³. No observations were changed. The mismatches are listed separately for checking against the original AMET extract.
+
+Station identifier and Random Forest split implications
+
+The frozen field named site_id concatenates the AQS physical location and POC. It represents 304 location–instrument IDs at 178 physical AQS sites. The 187,069 instrument-days span 153,009 physical site-days. There are 26,797 physical site-days represented by multiple instruments, and the frozen total and fire-only model values are identical within all of those groups.
+
+In the 557-restricted archived split, 151 physical site-years appear in both training and test, and 373 span more than one development fold. 14,902 of the 37,430 test rows (39.81%) share their physical site and year with training. 9,768 (26.10%) share the physical site, date, and the exact modeled total and fire-only values with training, through a different instrument. The existing holdout therefore supports separation by instrument-year. A rerun grouped by physical AQS site-year is needed before interpreting the results as held out at that physical grouping. The effect on model skill has not been estimated here. Manuscript site counts and the terminology and weighting of paired event counts should also be reconciled before resubmission.
+
+Reproduction
+
+The script runs with Python 3.12, pandas, NumPy, and Rasterio. Supply --paired for the frozen CSV, --aqs for the directory containing the two groups of EPA annual ZIPs, --dryad for the directory with the Dryad TIFFs and its files.json checksum catalog, --folds for the archived fold assignments CSV, and --output for a results directory. The manifest records the frozen data hash, the EPA input URLs and hashes, Dryad raster checksums and metadata, and the grouping audit. The two compressed comparisons retain all matched rows. The study manuscript and supplementary files were not edited during this verification.

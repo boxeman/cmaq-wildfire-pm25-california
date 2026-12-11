@@ -1,0 +1,376 @@
+{
+  "frozen_sha256": "f2e278ad52373f3a1a6f3d5b01f20f38d9c948d261ea34fe7e4941a33265070d",
+  "aqs_sources": [
+    {
+      "url": "https://aqs.epa.gov/aqsweb/airdata/daily_88101_2008.zip",
+      "sha256": "a50ba0464534c1b8a681229f0ff07adc6a4e3ff716d8701d88d194bc52672cba"
+    },
+    {
+      "url": "https://aqs.epa.gov/aqsweb/airdata/daily_88502_2008.zip",
+      "sha256": "ce9ca7a7a1aef0169ae519cf58bfd193122031ee1cd5b671816be18df1735780"
+    },
+    {
+      "url": "https://aqs.epa.gov/aqsweb/airdata/daily_88101_2009.zip",
+      "sha256": "5d41fc01218cb6cedc12d2f10657a10afe0c2257e64e24a8ce54eac3e7215a26"
+    },
+    {
+      "url": "https://aqs.epa.gov/aqsweb/airdata/daily_88502_2009.zip",
+      "sha256": "b975ae28ce2f5025a9796a9e651e490257c0d8624c2dbc8d3ba45de1c8c6fcba"
+    },
+    {
+      "url": "https://aqs.epa.gov/aqsweb/airdata/daily_88101_2010.zip",
+      "sha256": "d01e1b4e76ed963b0fdfc84722b2772a440561001a9145898e50daa48344346a"
+    },
+    {
+      "url": "https://aqs.epa.gov/aqsweb/airdata/daily_88502_2010.zip",
+      "sha256": "1d3d63102aaf909d437a17bc285e2b79e7889e1c21fd039730c1f4f9d1c01ad3"
+    },
+    {
+      "url": "https://aqs.epa.gov/aqsweb/airdata/daily_88101_2011.zip",
+      "sha256": "cd08b23cc4db39ed6c74cc9898efba0742ae0d71497ad1d7df46e0f308214d6d"
+    },
+    {
+      "url": "https://aqs.epa.gov/aqsweb/airdata/daily_88502_2011.zip",
+      "sha256": "0cb303c0e397502a9612d584c51f3a8d1607b49fd4ed49f761499e544f528501"
+    },
+    {
+      "url": "https://aqs.epa.gov/aqsweb/airdata/daily_88101_2012.zip",
+      "sha256": "1bf821445dbc73654eaccaf8cc5d9ae0464905e80913390a74583c4cb9a3c2c7"
+    },
+    {
+      "url": "https://aqs.epa.gov/aqsweb/airdata/daily_88502_2012.zip",
+      "sha256": "fb09191be0ef05e51705a61945abb627c0b8ab6640efa68c4204ab6b6cd56801"
+    },
+    {
+      "url": "https://aqs.epa.gov/aqsweb/airdata/daily_88101_2013.zip",
+      "sha256": "2c4c725ffd3c08966a1a3a96eaf13ac247d17ebcbf51d36bfa673ce62d20cd4e"
+    },
+    {
+      "url": "https://aqs.epa.gov/aqsweb/airdata/daily_88502_2013.zip",
+      "sha256": "5a913c664403c58ca4e039d9bbfb8478b10235fabf682d6c69fe36f9b79399f7"
+    },
+    {
+      "url": "https://aqs.epa.gov/aqsweb/airdata/daily_88101_2014.zip",
+      "sha256": "08ca941413bbd620e3ccbebee44fb88442848098c6a7584b995bfbc2d5bdbda6"
+    },
+    {
+      "url": "https://aqs.epa.gov/aqsweb/airdata/daily_88502_2014.zip",
+      "sha256": "1fe2a376ebb37965974c6356872cd248fa03a32b35a2d4b9c9fc7ad9d231e689"
+    },
+    {
+      "url": "https://aqs.epa.gov/aqsweb/airdata/daily_88101_2015.zip",
+      "sha256": "8366bc742d7c449840a41bbcab34c4916dbcf92647a268624d6ad4ee603d8d2a"
+    },
+    {
+      "url": "https://aqs.epa.gov/aqsweb/airdata/daily_88502_2015.zip",
+      "sha256": "1acab868074d28829ea0cf59180031c702ca970b1dec1eac00ffef0de626b32a"
+    },
+    {
+      "url": "https://aqs.epa.gov/aqsweb/airdata/daily_88101_2016.zip",
+      "sha256": "bb70b9a2050de500d5dde412d46045feca5c9699848a2a8111e166c47cd3fd05"
+    },
+    {
+      "url": "https://aqs.epa.gov/aqsweb/airdata/daily_88502_2016.zip",
+      "sha256": "9c862437cf322c36c760bab0f863fe0ec397121d9e4f83da2196859ab2604a8e"
+    },
+    {
+      "url": "https://aqs.epa.gov/aqsweb/airdata/daily_88101_2017.zip",
+      "sha256": "0a09c955d4a84e604acfb3d3bfc864a4bff883eaca9ac1deb208563204256d74"
+    },
+    {
+      "url": "https://aqs.epa.gov/aqsweb/airdata/daily_88502_2017.zip",
+      "sha256": "0152c51056a3c36d4dd0ccda84afd8df775db3e3f9a440a1b9b409a058158500"
+    },
+    {
+      "url": "https://aqs.epa.gov/aqsweb/airdata/daily_88101_2018.zip",
+      "sha256": "a82e60b1bd486ebd23adacedd4f1822a41cda0985194b3a21898e135cdf468e5"
+    },
+    {
+      "url": "https://aqs.epa.gov/aqsweb/airdata/daily_88502_2018.zip",
+      "sha256": "38f6b79cae0a40f1d47f443bb2c2121f2d9fc238f137f8e589ec9c192a443e37"
+    }
+  ],
+  "dryad_catalog": "https://datadryad.org/api/v2/versions/293166/files?per_page=100",
+  "dryad_sampled_sources": [
+    {
+      "file": "2008_fireonly.tif",
+      "sha256": "6c61e16f93789713e0c30c7191f577c579ee8ed8af69bd4c6c2a81abbf39b468",
+      "crs": "PROJCS[\"unknown\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Lambert_Conformal_Conic_2SP\"],PARAMETER[\"latitude_of_origin\",40],PARAMETER[\"central_meridian\",-97],PARAMETER[\"standard_parallel_1\",33],PARAMETER[\"standard_parallel_2\",45],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "bands": 366,
+      "shape": [
+        299,
+        459
+      ],
+      "transform": [
+        12000.0,
+        0.0,
+        -2556000.0,
+        0.0,
+        -12000.0,
+        1860000.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "descriptions": [],
+      "first_band_tags": {},
+      "last_band_tags": {}
+    },
+    {
+      "file": "2009_fireonly.tif",
+      "sha256": "bff6c5d6fb7ce3d3df92e1a2537d1a8b30f27a00a804c0bb9dd4298dd42f0358",
+      "crs": "PROJCS[\"unknown\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Lambert_Conformal_Conic_2SP\"],PARAMETER[\"latitude_of_origin\",40],PARAMETER[\"central_meridian\",-97],PARAMETER[\"standard_parallel_1\",33],PARAMETER[\"standard_parallel_2\",45],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "bands": 365,
+      "shape": [
+        299,
+        459
+      ],
+      "transform": [
+        12000.0,
+        0.0,
+        -2556000.0,
+        0.0,
+        -12000.0,
+        1860000.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "descriptions": [],
+      "first_band_tags": {},
+      "last_band_tags": {}
+    },
+    {
+      "file": "2010_fireonly.tif",
+      "sha256": "5ec500edf8fb794c8659a6ea3c9ac8d374655659955e14a874a0b07aa297b00a",
+      "crs": "PROJCS[\"unknown\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Lambert_Conformal_Conic_2SP\"],PARAMETER[\"latitude_of_origin\",40],PARAMETER[\"central_meridian\",-97],PARAMETER[\"standard_parallel_1\",33],PARAMETER[\"standard_parallel_2\",45],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "bands": 365,
+      "shape": [
+        299,
+        459
+      ],
+      "transform": [
+        12000.0,
+        0.0,
+        -2556000.0,
+        0.0,
+        -12000.0,
+        1860000.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "descriptions": [],
+      "first_band_tags": {},
+      "last_band_tags": {}
+    },
+    {
+      "file": "2011_fireonly.tif",
+      "sha256": "2bb583d8a78ae34bc5a2ffee8adfeeb734784f2ab2fff92e053d07fecaaa551b",
+      "crs": "PROJCS[\"unknown\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Lambert_Conformal_Conic_2SP\"],PARAMETER[\"latitude_of_origin\",40],PARAMETER[\"central_meridian\",-97],PARAMETER[\"standard_parallel_1\",33],PARAMETER[\"standard_parallel_2\",45],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "bands": 365,
+      "shape": [
+        299,
+        459
+      ],
+      "transform": [
+        12000.0,
+        0.0,
+        -2556000.0,
+        0.0,
+        -12000.0,
+        1860000.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "descriptions": [],
+      "first_band_tags": {},
+      "last_band_tags": {}
+    },
+    {
+      "file": "2012_fireonly.tif",
+      "sha256": "b1ffbbbeb797937da58cd2ad34e1c603dde837435c4b3e46658eb71b83fb0445",
+      "crs": "PROJCS[\"unknown\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Lambert_Conformal_Conic_2SP\"],PARAMETER[\"latitude_of_origin\",40],PARAMETER[\"central_meridian\",-97],PARAMETER[\"standard_parallel_1\",33],PARAMETER[\"standard_parallel_2\",45],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "bands": 366,
+      "shape": [
+        299,
+        459
+      ],
+      "transform": [
+        12000.0,
+        0.0,
+        -2556000.0,
+        0.0,
+        -12000.0,
+        1860000.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "descriptions": [],
+      "first_band_tags": {},
+      "last_band_tags": {}
+    },
+    {
+      "file": "2013_fireonly.tif",
+      "sha256": "ae6c84b1fc062e9c3a456bdd1e7ee254fafefd0bd45a5bb1440925870659f39d",
+      "crs": "PROJCS[\"unknown\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Lambert_Conformal_Conic_2SP\"],PARAMETER[\"latitude_of_origin\",40],PARAMETER[\"central_meridian\",-97],PARAMETER[\"standard_parallel_1\",33],PARAMETER[\"standard_parallel_2\",45],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "bands": 365,
+      "shape": [
+        246,
+        396
+      ],
+      "transform": [
+        12000.0,
+        0.0,
+        -2412000.0,
+        0.0,
+        -12000.0,
+        1332000.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "descriptions": [],
+      "first_band_tags": {},
+      "last_band_tags": {}
+    },
+    {
+      "file": "2014_fireonly.tif",
+      "sha256": "672ccc8a49325515d1c643e789deb1d8362505cb37a5e8f64f997397ddd8fbc7",
+      "crs": "PROJCS[\"unknown\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Lambert_Conformal_Conic_2SP\"],PARAMETER[\"latitude_of_origin\",40],PARAMETER[\"central_meridian\",-97],PARAMETER[\"standard_parallel_1\",33],PARAMETER[\"standard_parallel_2\",45],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "bands": 365,
+      "shape": [
+        246,
+        396
+      ],
+      "transform": [
+        12000.0,
+        0.0,
+        -2412000.0,
+        0.0,
+        -12000.0,
+        1332000.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "descriptions": [],
+      "first_band_tags": {},
+      "last_band_tags": {}
+    },
+    {
+      "file": "2015_fireonly.tif",
+      "sha256": "355bd95ba1db8fa5f5bbc91e36cab42d70eacf6d43e1343e9c5e6132cbb5d08f",
+      "crs": "PROJCS[\"unknown\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Lambert_Conformal_Conic_2SP\"],PARAMETER[\"latitude_of_origin\",40],PARAMETER[\"central_meridian\",-97],PARAMETER[\"standard_parallel_1\",33],PARAMETER[\"standard_parallel_2\",45],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "bands": 365,
+      "shape": [
+        246,
+        396
+      ],
+      "transform": [
+        12000.0,
+        0.0,
+        -2412000.0,
+        0.0,
+        -12000.0,
+        1332000.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "descriptions": [],
+      "first_band_tags": {},
+      "last_band_tags": {}
+    },
+    {
+      "file": "2016_fireonly.tif",
+      "sha256": "c5fc68d1cd4069ab6e3d91d1c980e8cdfaec6380f7b863305359dc6e5ae9818b",
+      "crs": "PROJCS[\"unknown\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Lambert_Conformal_Conic_2SP\"],PARAMETER[\"latitude_of_origin\",40],PARAMETER[\"central_meridian\",-97],PARAMETER[\"standard_parallel_1\",33],PARAMETER[\"standard_parallel_2\",45],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "bands": 366,
+      "shape": [
+        246,
+        396
+      ],
+      "transform": [
+        12000.0,
+        0.0,
+        -2412000.0,
+        0.0,
+        -12000.0,
+        1332000.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "descriptions": [],
+      "first_band_tags": {},
+      "last_band_tags": {}
+    },
+    {
+      "file": "2017_fireonly.tif",
+      "sha256": "81b65212a57ce1c2d5af0fadff907d0bfb378b8c2b8ba91f45b59a7400b9cdaf",
+      "crs": "PROJCS[\"unknown\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Lambert_Conformal_Conic_2SP\"],PARAMETER[\"latitude_of_origin\",40],PARAMETER[\"central_meridian\",-97],PARAMETER[\"standard_parallel_1\",33],PARAMETER[\"standard_parallel_2\",45],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "bands": 365,
+      "shape": [
+        246,
+        396
+      ],
+      "transform": [
+        12000.0,
+        0.0,
+        -2412000.0,
+        0.0,
+        -12000.0,
+        1332000.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "descriptions": [],
+      "first_band_tags": {},
+      "last_band_tags": {}
+    },
+    {
+      "file": "2018_fireonly.tif",
+      "sha256": "81a1759f5ceece691cc6affbcfe62ad15ee262c508aabfe70aee68527fcced19",
+      "crs": "PROJCS[\"unknown\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Lambert_Conformal_Conic_2SP\"],PARAMETER[\"latitude_of_origin\",40],PARAMETER[\"central_meridian\",-97],PARAMETER[\"standard_parallel_1\",33],PARAMETER[\"standard_parallel_2\",45],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "bands": 365,
+      "shape": [
+        246,
+        396
+      ],
+      "transform": [
+        12000.0,
+        0.0,
+        -2412000.0,
+        0.0,
+        -12000.0,
+        1332000.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "descriptions": [],
+      "first_band_tags": {},
+      "last_band_tags": {}
+    }
+  ],
+  "aqs_method": "Match Date Local plus AQS state/county/site code with unpadded POC appended. All eligible summaries for that site and POC are considered. Nearest agreement is not inference of exact original method or selection.",
+  "raster_method": "Annual bands indexed by calendar day, subject to documented verification of band dates. WGS84 site coordinates transformed into the archive CRS and sampled by containing pixel.",
+  "grouping_crosscheck": {
+    "fold_assignments_sha256": "42006b4af2885caffc70fde73fe23ee3b70c666bf54d2d51fc4a1c82494cdaa5",
+    "frozen_monitor_ids": 304,
+    "physical_aqs_locations": 178,
+    "physical_site_days": 153009,
+    "site_days_with_multiple_pocs": 26797,
+    "multi_poc_site_days_with_identical_modeled_total_and_fire": 26797,
+    "restricted_location_years": 1475,
+    "location_years_in_both_train_and_test": 151,
+    "location_years_in_multiple_development_folds": 373,
+    "restricted_test_rows": 37430,
+    "test_rows_sharing_location_year": 14902,
+    "test_rows_sharing_location_date_and_model_values": 9768
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "archive": "https://satepsanone.nesdis.noaa.gov/pub/FIRE/web/HMS/Smoke_Polygons/Shapefile/Annual_Bundles/",
+  "input_sha256": "f2e278ad52373f3a1a6f3d5b01f20f38d9c948d261ea34fe7e4941a33265070d",
+  "packages": {
+    "numpy": "2.5.2",
+    "pandas": "3.0.1",
+    "shapely": "2.1.2",
+    "pyshp": "3.0.3",
+    "tzdata": "2026.3"
+  },
+  "date_rule": "Polygon Start UTC converted to America/Los_Angeles; UTC start date checked separately.",
+  "coverage_rule": "Point intersects polygon including boundary, any density, binary positive labels only.",
+  "lag_rule": "CMAQ date equals observation date minus lag. Fixed site-days with all seven model values.",
+  "source_bundles": [
+    {
+      "year": 2008,
+      "url": "https://satepsanone.nesdis.noaa.gov/pub/FIRE/web/HMS/Smoke_Polygons/Shapefile/Annual_Bundles/hms_smoke2008.zip",
+      "sha256": "ed9fe3116e187b6949db09e91e8454d065c5982acbc0566b752dc324e3c29842",
+      "features_in_bundle": 23277,
+      "intersecting_extent_repairs": 3
+    },
+    {
+      "year": 2009,
+      "url": "https://satepsanone.nesdis.noaa.gov/pub/FIRE/web/HMS/Smoke_Polygons/Shapefile/Annual_Bundles/hms_smoke2009.zip",
+      "sha256": "0e92cdd3d42891c53823e08b3dfa7c034483f147b855025a76633aa65dbf067e",
+      "features_in_bundle": 23473,
+      "intersecting_extent_repairs": 0
+    },
+    {
+      "year": 2010,
+      "url": "https://satepsanone.nesdis.noaa.gov/pub/FIRE/web/HMS/Smoke_Polygons/Shapefile/Annual_Bundles/hms_smoke2010.zip",
+      "sha256": "bd605e39e5f8cc37de42a557895090ef377ab4d3cbe07c8068c3af838d3c4a48",
+      "features_in_bundle": 27230,
+      "intersecting_extent_repairs": 0
+    },
+    {
+      "year": 2011,
+      "url": "https://satepsanone.nesdis.noaa.gov/pub/FIRE/web/HMS/Smoke_Polygons/Shapefile/Annual_Bundles/hms_smoke2011.zip",
+      "sha256": "7134cac97dbfb0c0bbc053c9d489b16d14939668be9f318a59d02d811bee7491",
+      "features_in_bundle": 33720,
+      "intersecting_extent_repairs": 3
+    },
+    {
+      "year": 2012,
+      "url": "https://satepsanone.nesdis.noaa.gov/pub/FIRE/web/HMS/Smoke_Polygons/Shapefile/Annual_Bundles/hms_smoke2012.zip",
+      "sha256": "500499367dcaab2bb9aad3513c8642628607161ba03d79baf3e8ef8b39bc7d35",
+      "features_in_bundle": 27966,
+      "intersecting_extent_repairs": 1
+    },
+    {
+      "year": 2013,
+      "url": "https://satepsanone.nesdis.noaa.gov/pub/FIRE/web/HMS/Smoke_Polygons/Shapefile/Annual_Bundles/hms_smoke2013.zip",
+      "sha256": "60bc9fa0f1752f83bff13df03ba897d9b8a916340098f170acb77a13df940c64",
+      "features_in_bundle": 23151,
+      "intersecting_extent_repairs": 1
+    },
+    {
+      "year": 2014,
+      "url": "https://satepsanone.nesdis.noaa.gov/pub/FIRE/web/HMS/Smoke_Polygons/Shapefile/Annual_Bundles/hms_smoke2014.zip",
+      "sha256": "a8e3f310709b2beb9e5ced049dff643b7a3ba09888ea6e4e61bb2bfa3598eec6",
+      "features_in_bundle": 18562,
+      "intersecting_extent_repairs": 0
+    },
+    {
+      "year": 2015,
+      "url": "https://satepsanone.nesdis.noaa.gov/pub/FIRE/web/HMS/Smoke_Polygons/Shapefile/Annual_Bundles/hms_smoke2015.zip",
+      "sha256": "8335bfcb61a765b2e742c09630f276001e223337574be3a44520c2c81c5da7bb",
+      "features_in_bundle": 16349,
+      "intersecting_extent_repairs": 0
+    },
+    {
+      "year": 2016,
+      "url": "https://satepsanone.nesdis.noaa.gov/pub/FIRE/web/HMS/Smoke_Polygons/Shapefile/Annual_Bundles/hms_smoke2016.zip",
+      "sha256": "33616ee1f229351992d2986ceb7f313965681fe564d083c8a503267bc27d6633",
+      "features_in_bundle": 21267,
+      "intersecting_extent_repairs": 1
+    },
+    {
+      "year": 2017,
+      "url": "https://satepsanone.nesdis.noaa.gov/pub/FIRE/web/HMS/Smoke_Polygons/Shapefile/Annual_Bundles/hms_smoke2017.zip",
+      "sha256": "d664ad531709ebb5f9323eefd0fb50305e466a58bf0c90b2d1be7b74b93449ed",
+      "features_in_bundle": 26187,
+      "intersecting_extent_repairs": 0
+    },
+    {
+      "year": 2018,
+      "url": "https://satepsanone.nesdis.noaa.gov/pub/FIRE/web/HMS/Smoke_Polygons/Shapefile/Annual_Bundles/hms_smoke2018.zip",
+      "sha256": "534949c2713f0daffd9fd32d0b48975b61c786dc36d62140a91648d20093b83d",
+      "features_in_bundle": 41294,
+      "intersecting_extent_repairs": 0
+    }
+  ]
+}

@@ -1,12 +1,14 @@
 # CMAQ wildfire PM2.5 evaluation in California
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22677978.svg)](https://doi.org/10.5281/zenodo.22677978)
+[![Zenodo DOI (all versions)](https://zenodo.org/badge/DOI/10.5281/zenodo.22677977.svg)](https://doi.org/10.5281/zenodo.22677977)
 
-This repository contains the frozen data, code, fold assignments, diagnostic outputs, and recalculated tables supporting the manuscript *Evaluating CMAQ Representation of Wildfire PM2.5 in California (2008–2018): Regime-Dependent Performance and Nonlinear Error Structure*.
+This repository supports the manuscript *Evaluating CMAQ performance for wildfire PM₂.₅ across California fire seasons*.
 
-**Archive status:** GitHub release `v1.0.0` is archived in Zenodo at [https://doi.org/10.5281/zenodo.22677978](https://doi.org/10.5281/zenodo.22677978). The all-versions concept DOI is [https://doi.org/10.5281/zenodo.22677977](https://doi.org/10.5281/zenodo.22677977).
+Release **v1.1.0** adds the scripts and supporting outputs for the resubmitted manuscript. See the [revision workflow](major_revision/README.md) for the paired-day lag analyses, physical site-day sensitivity, Random Forest rerun grouped by physical AQS site-year, and source-data audits. The revised descriptive and threshold-detection analyses use all 187,069 eligible instrument-days. The 557 µg m⁻³ restriction is a sensitivity analysis.
 
-## Study scope
+Release **v1.0.0** documents the original frozen analysis, described below. Its exact version DOI is [10.5281/zenodo.22677978](https://doi.org/10.5281/zenodo.22677978). The [Zenodo record series](https://doi.org/10.5281/zenodo.22677977) lists the version-specific records.
+
+## Original study scope
 
 The analysis evaluates daily paired Community Multiscale Air Quality (CMAQ) estimates and monitoring observations during California fire seasons (June–October), 2008–2018. It includes conventional descriptive metrics, paired event detection at 12 and 35 µg m⁻³, Klamath and Rim Fire case studies, and a grouped leakage-resistant Random Forest diagnostic of CMAQ error.
 
@@ -20,7 +22,7 @@ The primary quality-control population contains 187,051 site-days. Eighteen othe
 - `CITATION.cff`: machine-readable citation metadata for GitHub and Zenodo.
 - `MANIFEST.sha256`: SHA-256 checksums for the archived package.
 
-## Reproduction
+## Reproduction of v1.0.0
 
 Python 3.12 was used for the frozen run. Create a clean environment and install the pinned packages:
 
@@ -49,7 +51,7 @@ The frozen input SHA-256 is `f2e278ad52373f3a1a6f3d5b01f20f38d9c948d261ea34fe7e4
 
 ## Citation
 
-Please cite the archived version used for the manuscript:
+For the original analysis, cite:
 
 > Bonilla, E. X., et al. (2026). *Reproducibility package for evaluating CMAQ representation of wildfire PM2.5 in California 2008–2018* (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.22677978
 

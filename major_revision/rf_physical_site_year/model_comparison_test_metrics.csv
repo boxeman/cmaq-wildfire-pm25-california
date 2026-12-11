@@ -1,0 +1,7 @@
+analysis,model,feature_set,n,r2_coefficient_of_determination,pearson_r,rmse_ug_m3,mae_ug_m3,mean_residual_pred_minus_actual_ug_m3
+primary,leakage_resistant_random_forest,cmaq_fire_pm25 | latitude | longitude | year | month | dayofyear | distance_to_fire_km | distance_to_fire_missing | n_obs_records,37752,0.6065688567870263,0.7807289848521105,6.2415133479139016,3.448661013251736,0.48791995632723917
+primary,training_mean_baseline,none,37752,-0.001228293149261761,,9.956852945571848,5.069974271576527,0.3487438446385732
+primary,linear_regression,cmaq_fire_pm25 | latitude | longitude | year | month | dayofyear | distance_to_fire_km | distance_to_fire_missing | n_obs_records,37752,0.4316308058598314,0.6604666229418855,7.501891897829178,4.3795041704674,0.5203192473696451
+primary,fire_only_random_forest,cmaq_fire_pm25,37752,0.4043326929828054,0.6392972292313366,7.6799327752770825,4.4750009077135555,0.44799461094515364
+component_sensitivity,no_fire_component_sensitivity_rf,cmaq_nofire_pm25 | latitude | longitude | year | month | dayofyear | distance_to_fire_km | distance_to_fire_missing | n_obs_records,37752,0.44252078936166084,0.6750034905076664,7.429675989013063,3.7768680518650823,0.4530208429297341
+raw_extreme_sensitivity,random_forest_including_quarantined_extremes,cmaq_fire_pm25 | latitude | longitude | year | month | dayofyear | distance_to_fire_km | distance_to_fire_missing | n_obs_records,37752,0.6049952233640556,0.7795405412736995,6.253983194913556,3.4511054883252763,0.515708058206791
